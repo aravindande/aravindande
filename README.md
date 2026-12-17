@@ -11,7 +11,7 @@ I build data solutions end to end: auditing the data, training and evaluating mo
 | Project | What it does | Links |
 |---|---|---|
 | **TicketRouter** | NLP system that routes customer support tickets to six team queues and flags urgent cases. A fine-tuned DistilBERT model reached 0.91 macro F1 and cut misrouted tickets by 72% compared with keyword rules. | [Live demo](https://nlp-capstone-support-tickets.streamlit.app) · [Code](https://github.com/aravindande/nlp-capstone-support-tickets) |
-| **Clockwise** | Public web app that helps shift workers and students plan work, sleep, workouts and meals, with Google sign-in and timed push reminders. | [Live site](https://clockwise-a8d7c.web.app) |
+| **Clockwise** | Public web app that helps shift workers and students plan work, sleep, workouts and meals, with Google sign-in and timed push reminders. | [Live site](https://clockwise-a8d7c.web.app) · [Code](https://github.com/aravindande/clockwise) |
 
 ## Skills
 
